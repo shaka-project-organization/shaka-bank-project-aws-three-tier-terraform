@@ -1,0 +1,5 @@
+.terraform/
+.terraform.lock.hcl
+docker-git-runner-setup/.env
+*.tfstate
+*.tfstate.backup
